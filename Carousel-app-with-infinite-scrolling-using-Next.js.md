@@ -1,4 +1,3 @@
-# Carousel app with infinite scrolling using Next.js
 A simple and elegant image carousal app created using Next.js and supports infinite scrolling and touch swipe gestures.
 ## [APP LINK](https://carousel-app.arunabharjun.vercel.app/)
 ![](https://arunabharjun.com/api/project/photo/carousel-app)
