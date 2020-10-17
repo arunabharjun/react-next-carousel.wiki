@@ -1,0 +1,5 @@
+### [📱App Link ](https://github.com/arunabharjun/react-next-carousel/wiki/Carousel-app-with-infinite-scrolling-using-Next.js#app-link)
+### [▶️ Getting Started](https://github.com/arunabharjun/react-next-carousel/wiki/Carousel-app-with-infinite-scrolling-using-Next.js#%EF%B8%8F-getting-started)
+### [⬇️ Installing dependencies](https://github.com/arunabharjun/react-next-carousel/wiki/Carousel-app-with-infinite-scrolling-using-Next.js#%EF%B8%8F-installing-dependencies)
+### [🖥 Viewing the app](https://github.com/arunabharjun/react-next-carousel/wiki/Carousel-app-with-infinite-scrolling-using-Next.js#-viewing-the-app)
+### [🌟 Features](https://github.com/arunabharjun/react-next-carousel/wiki/Carousel-app-with-infinite-scrolling-using-Next.js#-features)
